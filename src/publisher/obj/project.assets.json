@@ -50,10 +50,10 @@
           }
         }
       },
-      "Microsoft.AspNetCore.OpenApi/10.0.10": {
+      "Microsoft.AspNetCore.OpenApi/10.0.15": {
         "type": "package",
         "dependencies": {
-          "Microsoft.OpenApi": "2.0.0"
+          "Microsoft.OpenApi": "[2.13.0, 3.0.0)"
         },
         "compile": {
           "lib/net10.0/Microsoft.AspNetCore.OpenApi.dll": {
@@ -72,7 +72,7 @@
           "build/Microsoft.AspNetCore.OpenApi.targets": {}
         }
       },
-      "Microsoft.OpenApi/2.0.0": {
+      "Microsoft.OpenApi/2.13.1": {
         "type": "package",
         "compile": {
           "lib/net8.0/Microsoft.OpenApi.dll": {
@@ -173,10 +173,10 @@
         "tools/uninstall.ps1"
       ]
     },
-    "Microsoft.AspNetCore.OpenApi/10.0.10": {
-      "sha512": "d4Atx9IHq7JgX0F/h7Db+m9zAUzC+cKdI9k+OWnnyQIOUQtfvjIEuhvbjPigVMkAmPUgCbJ8Yp6M9ghUqHtJSQ==",
+    "Microsoft.AspNetCore.OpenApi/10.0.15": {
+      "sha512": "pptFDPMWyPDDtt68s/HsvLYeHJ0WQtntjyve6ztp/5MrLOEzdZvafYIyWSeErtexIGaB8XGYCnnUK8T/Vn4MwQ==",
       "type": "package",
-      "path": "microsoft.aspnetcore.openapi/10.0.10",
+      "path": "microsoft.aspnetcore.openapi/10.0.15",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -187,14 +187,14 @@
         "build/Microsoft.AspNetCore.OpenApi.targets",
         "lib/net10.0/Microsoft.AspNetCore.OpenApi.dll",
         "lib/net10.0/Microsoft.AspNetCore.OpenApi.xml",
-        "microsoft.aspnetcore.openapi.10.0.10.nupkg.sha512",
+        "microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
         "microsoft.aspnetcore.openapi.nuspec"
       ]
     },
-    "Microsoft.OpenApi/2.0.0": {
-      "sha512": "GGYLfzV/G/ct80OZ45JxnWP7NvMX1BCugn/lX7TH5o0lcVaviavsLMTxmFV2AybXWjbi3h6FF1vgZiTK6PXndw==",
+    "Microsoft.OpenApi/2.13.1": {
+      "sha512": "qPyM4L+CQvM7ljcJN15e3lTx3439fBZoGs03OlpfxiUUxxhPJX+7h8BCJQO1z6ANQbxBAirMA4JkHq7j/naA/A==",
       "type": "package",
-      "path": "microsoft.openapi/2.0.0",
+      "path": "microsoft.openapi/2.13.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -205,7 +205,7 @@
         "lib/netstandard2.0/Microsoft.OpenApi.dll",
         "lib/netstandard2.0/Microsoft.OpenApi.pdb",
         "lib/netstandard2.0/Microsoft.OpenApi.xml",
-        "microsoft.openapi.2.0.0.nupkg.sha512",
+        "microsoft.openapi.2.13.1.nupkg.sha512",
         "microsoft.openapi.nuspec"
       ]
     },
@@ -233,24 +233,25 @@
     "net10.0": [
       "AWSSDK.Extensions.NETCore.Setup >= 4.0.100.8",
       "AWSSDK.SQS >= 4.0.100.8",
-      "Microsoft.AspNetCore.OpenApi >= 10.0.10",
+      "Microsoft.AspNetCore.OpenApi >= 10.0.15",
+      "Microsoft.OpenApi >= 2.13.1",
       "Scalar.AspNetCore >= 2.16.20"
     ]
   },
   "packageFolders": {
-    "/Users/lucascastro/.nuget/packages/": {}
+    "/home/transformer/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/lucascastro/Desenvolvimento/Dotnet/DotNet-AWS-SQS/src/publisher/publishApi.csproj",
+      "projectUniqueName": "/data/code/src/publisher/publishApi.csproj",
       "projectName": "publishApi",
-      "projectPath": "/Users/lucascastro/Desenvolvimento/Dotnet/DotNet-AWS-SQS/src/publisher/publishApi.csproj",
-      "packagesPath": "/Users/lucascastro/.nuget/packages/",
-      "outputPath": "/Users/lucascastro/Desenvolvimento/Dotnet/DotNet-AWS-SQS/src/publisher/obj/",
+      "projectPath": "/data/code/src/publisher/publishApi.csproj",
+      "packagesPath": "/home/transformer/.nuget/packages/",
+      "outputPath": "/data/code/src/publisher/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/Users/lucascastro/.nuget/NuGet/NuGet.Config"
+        "/home/transformer/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -275,7 +276,7 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.300"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net10.0": {
@@ -292,7 +293,12 @@
           },
           "Microsoft.AspNetCore.OpenApi": {
             "target": "Package",
-            "version": "[10.0.10, )"
+            "version": "[10.0.15, )"
+          },
+          "Microsoft.OpenApi": {
+            "suppressParent": "All",
+            "target": "Package",
+            "version": "[2.13.1, )"
           },
           "Scalar.AspNetCore": {
             "target": "Package",
@@ -318,7 +324,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.302/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
@@ -735,17 +741,5 @@
         }
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1903",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "libraryId": "Microsoft.OpenApi",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    }
-  ]
+  }
 }

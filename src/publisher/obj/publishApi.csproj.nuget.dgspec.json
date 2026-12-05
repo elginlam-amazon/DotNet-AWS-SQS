@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "/Users/lucascastro/Desenvolvimento/Dotnet/DotNet-AWS-SQS/src/publisher/publishApi.csproj": {}
+    "/data/code/src/publisher/publishApi.csproj": {}
   },
   "projects": {
-    "/Users/lucascastro/Desenvolvimento/Dotnet/DotNet-AWS-SQS/src/publisher/publishApi.csproj": {
+    "/data/code/src/publisher/publishApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/lucascastro/Desenvolvimento/Dotnet/DotNet-AWS-SQS/src/publisher/publishApi.csproj",
+        "projectUniqueName": "/data/code/src/publisher/publishApi.csproj",
         "projectName": "publishApi",
-        "projectPath": "/Users/lucascastro/Desenvolvimento/Dotnet/DotNet-AWS-SQS/src/publisher/publishApi.csproj",
-        "packagesPath": "/Users/lucascastro/.nuget/packages/",
-        "outputPath": "/Users/lucascastro/Desenvolvimento/Dotnet/DotNet-AWS-SQS/src/publisher/obj/",
+        "projectPath": "/data/code/src/publisher/publishApi.csproj",
+        "packagesPath": "/home/transformer/.nuget/packages/",
+        "outputPath": "/data/code/src/publisher/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/lucascastro/.nuget/NuGet/NuGet.Config"
+          "/home/transformer/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -39,7 +39,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -56,7 +56,12 @@
             },
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
-              "version": "[10.0.10, )"
+              "version": "[10.0.15, )"
+            },
+            "Microsoft.OpenApi": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.13.1, )"
             },
             "Scalar.AspNetCore": {
               "target": "Package",
@@ -82,7 +87,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",
