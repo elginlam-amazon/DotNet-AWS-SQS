@@ -15,7 +15,7 @@ namespace consumer.Services
         public ConsumerWorker(IConfiguration config, IAmazonSQS sqsClient, ILogger<ConsumerWorker> logger)
         {
             _sqsClient = sqsClient;
-            _queueUrl = config["AWS:UrlQueue"];
+            _queueUrl = config["AWS:UrlQueue"] ?? string.Empty;
             _logger = logger;
         }
 

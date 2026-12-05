@@ -10,7 +10,7 @@ namespace publisher.Services
         public SqsService(IConfiguration config, IAmazonSQS sqsClient)
         {
             _sqsClient = sqsClient;
-            _queueUrl = config["AWS:UrlQueue"];
+            _queueUrl = config["AWS:UrlQueue"] ?? string.Empty;
         }
 
         public async Task SendMessageAsync(string msg)
